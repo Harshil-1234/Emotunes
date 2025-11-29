@@ -1,0 +1,5 @@
+myenv/
+.env
+__pycache__
+static/lib/waypoints/links.php
+vercel.json
